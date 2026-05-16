@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">SkinAI</string>
+    <string name="tagline">Smart Skin Analysis &amp; Routine Builder</string>
+    <string name="disclaimer">SkinAI provides cosmetic skincare guidance only. This is not a medical diagnosis. Consult a dermatologist for clinical concerns.</string>
+
+    <string name="cta_scan">Start Face Scan</string>
+    <string name="cta_questionnaire">Use Manual Questionnaire</string>
+    <string name="cta_view_routine">View My Routine</string>
+    <string name="cta_my_products">My Products</string>
+    <string name="cta_progress">Progress</string>
+
+    <string name="lighting_good">Lighting looks good</string>
+    <string name="lighting_low">Move to brighter, even light</string>
+    <string name="lighting_high">Reduce direct light / glare</string>
+    <string name="lighting_uneven">Lighting is uneven on face</string>
+    <string name="scan_align">Align your face inside the oval</string>
+    <string name="scan_capture">Capture</string>
+
+    <string name="results_title">Skin Analysis</string>
+    <string name="routine_am">Morning</string>
+    <string name="routine_pm">Night</string>
+
+    <string name="permission_camera_required">Camera permission is required for face scanning.</string>
+</resources>
